@@ -36,5 +36,5 @@ By default the downloaded books are stored using the ident number (i.e. 87652.ep
 
 The information about the matching books can be stored in a file using the -o option followed by a name for the file.
 
-The search is performed using the provided information (author and/or title and/or language code).
+The search is performed using the provided information (author and/or title and/or language code). Using -a Cervantes will show/download all the books from any author matching Cervantes in the name or surname. We can use a part of the string, i.e. Cerv, and it will match all the authors matching Cerv in any part of the name and surname.
 
