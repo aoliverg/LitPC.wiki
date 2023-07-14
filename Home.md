@@ -30,3 +30,16 @@ optional arguments:
   -r, --rename          Rename the downloaded file to author+title+language.
 ```
 
+To get a list of all the books in English from Charles Dickens, we can write:
+
+```
+python3 searchGutenberg.py -a "Dickens, Charles" --lang en -o dickens-gutenberg.txt
+```
+
+If we also want to download them:
+
+```
+python3 searchGutenberg.py -a "Dickens, Charles" --lang en -o dickens-gutenberg.txt -d
+```
+
+
